@@ -1,0 +1,17 @@
+{
+    "name": "ps0",
+    "version": "1.0.0",
+    "description": "6.102 PS0 — Turtle Graphics",
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "start": "npm run build && node dist/src/turtlesoup.js",
+        "test": "npm run build && mocha --timeout 10000 'dist/test/**/*.test.js'"
+    },
+    "devDependencies": {
+        "@types/mocha": "^10.0.6",
+        "@types/node": "^20.11.0",
+        "mocha": "^10.3.0",
+        "typescript": "^5.3.3"
+    }
+}
